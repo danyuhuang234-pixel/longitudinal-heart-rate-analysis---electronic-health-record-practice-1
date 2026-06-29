@@ -1,0 +1,62 @@
+# Local data
+mimic-iv-clinical-database-demo-2.2/
+mimic_heart_rate_long_format.csv
+virtual_patient_followup.csv
+
+# Common data/database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Notebook/runtime artifacts
+.ipynb_checkpoints/
+.jupyter_runtime/
+anaconda_projects/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment files
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+ENV/
+
+# Model artifacts
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.h5
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.tgz
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local agent/Codex workspace metadata
+.agents/
+.codex/
+
+# Miscellaneous local prompts or scratch files
+gemini-prompt-*.txt
